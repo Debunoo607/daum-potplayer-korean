@@ -62,3 +62,4 @@ Set a keyboard shortcut for subtitle sync offset on day one. It is the single se
 Daum PotPlayer is a product of Daum Communications and its respective rights holders. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour can differ between releases.
 
 <!-- m:474dc45825 -->
+
